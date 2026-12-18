@@ -1,0 +1,14 @@
+{
+  "usuarioAdminValido": {
+    "email": "desafio.nttdata@gmail.com",
+    "password": "eliel123@"
+  },
+  "usuarioPadraoValido": {
+    "email": "desafio.nttdata2@gmail.com",
+    "password": "eliel123@"
+  },
+  "usuarioInvalido": {
+    "email": "desafio.nttdata3@gmail.com",
+    "password": "eliel123@"
+  }
+}
